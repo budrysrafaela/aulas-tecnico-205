@@ -1,0 +1,37 @@
+<html>
+    <head>
+        <title>Site da Rafinha</title>
+        <body>
+            <h1>Rafinha</h1>
+            <h2>rafinha</h2>
+            <h3>rafinha</h3>
+            <h4>rafinha</h4>
+            <h5>rafinha</h5>
+            <h6>rafinha</h6>
+            <ul>
+            <li>Rúbia</li>
+            <li>Dudu</li>
+            <li>thay</li>
+            <li>panlo</li>
+            <li>pietra</li>
+            </ul>
+            <ol>
+                <li>esfiha</li>
+                <li>Subway</li>
+                <li>shawarma</li>
+                <li>feijao preto</li>
+                <li>Canjica</li>
+            </ol>
+            <table>
+                <Tr>
+                    <th>nome</th>
+                    <th>idade</th>
+                    <th>cidade</th>
+                </Tr>
+                <td>rafinha</td>
+                <td>16</td>
+                <td>florianopolis</td>
+            </table>
+        </body>
+    </head>
+</html>
